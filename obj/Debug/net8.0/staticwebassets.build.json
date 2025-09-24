@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Y9vDLLRbpYZ0cfY2NJylbCCtagYXPI/1UT2XIQUrnAk=",
+  "Source": "TvShowTracker.Api",
+  "BasePath": "_content/TvShowTracker.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
