@@ -2,6 +2,7 @@
 
 ## Prerequisites
 .NET 8SDK
+
 SQLITE (optional, if you want to inspect the database)
 
 ## Setup & Installation
@@ -27,7 +28,7 @@ This creates the SQLite database and tables automatically.
    ```bash
     dotnet run
    
-The API will start at http://localhost:5007.
+The API will run locally on your machine; the exact URL and port will be shown in the console when you run `dotnet run`.
 
 5. Open Swagger UI
-Navigate to http://localhost:5007/swagger/index.html to see and test all endpoints.
+Once the API is running, navigate to `/swagger/index.html` on your local machine.
